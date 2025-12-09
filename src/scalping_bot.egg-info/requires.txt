@@ -1,0 +1,8 @@
+ccxt>=4.2.20
+pandas>=2.2.2
+numpy>=1.26.0
+PyYAML>=6.0.0
+
+[dev]
+mypy
+ruff

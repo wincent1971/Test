@@ -1,0 +1,30 @@
+mode: paper
+poll_interval: 10
+base_currency: USDT
+initial_equity: 10000
+data_lookback: 200
+exchange:
+  name: binanceusdm
+  sandbox: true
+  rate_limit_sleep: 0.5
+strategies:
+  - symbol: BTC/USDT
+    timeframe: 1m
+    window: 60
+    pullback_threshold: 0.0015
+    take_profit: 0.002
+    stop_loss: 0.001
+    rsi_upper: 70
+    rsi_lower: 30
+    max_position_fraction: 0.12
+    cool_down_seconds: 45
+  - symbol: ETH/USDT
+    timeframe: 1m
+    window: 48
+    pullback_threshold: 0.0012
+    take_profit: 0.0018
+    stop_loss: 0.0009
+    rsi_upper: 68
+    rsi_lower: 32
+    max_position_fraction: 0.15
+    cool_down_seconds: 30
