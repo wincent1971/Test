@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: scalping-bot
+Version: 0.1.0
+Summary: BTC/ETH VWAP pullback scalping bot
+Author: Your Team
+Requires-Python: >=3.11
+Requires-Dist: ccxt>=4.2.20
+Requires-Dist: pandas>=2.2.2
+Requires-Dist: numpy>=1.26.0
+Requires-Dist: PyYAML>=6.0.0
+Provides-Extra: dev
+Requires-Dist: mypy; extra == "dev"
+Requires-Dist: ruff; extra == "dev"
